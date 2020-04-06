@@ -13,4 +13,5 @@ To quickly open the local folder, you can search for `%localappdata%` in the fil
 **Mac & Linux**
 
 User home directory in a folder called `SlimTrade`.
+
 SlimTrade is currently untested on these platforms.
