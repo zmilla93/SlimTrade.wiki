@@ -8,7 +8,7 @@ Separate save files are used for the different SlimTrade windows, with `settings
 
 `C:\Users\USERNAME\AppData\Local\SlimTrade`
 
-To quickly open the local folder, you can search for `%localappdata%` in the file explorer.
+To quickly open the local folder, search for `%localappdata%` in the file explorer.
 
 **Mac & Linux**
 
