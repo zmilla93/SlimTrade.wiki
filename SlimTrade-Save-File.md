@@ -1,0 +1,15 @@
+If absolutely necessary, you can manually edit or delete the SlimTrade save files. You should only edit these file if you know what you are doing, as you risk corrupting the save file or causing unintended consequences. It is safe to delete any file, or even the entire folder.
+
+Separate save files are used for the different SlimTrade windows, with `settings.json` being the main file that stores the info from the options window.
+
+## Save File Location
+
+**Windows**
+
+`C:\Users\USERNAME\AppData\Local\SlimTrade`
+
+To quickly open the local folder, you can search for `%localappdata%` in the file explorer.
+
+**Mac & Linux**
+
+User home directory in a folder called "SlimTrade".
