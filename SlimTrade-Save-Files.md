@@ -2,7 +2,7 @@ If absolutely necessary, you can manually edit or delete the SlimTrade save file
 
 Separate save files are used for the different SlimTrade windows, with `settings.json` being the main file that stores the info from the options window.
 
-## Save File Location
+## Save Location
 
 **Windows**
 
