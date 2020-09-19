@@ -7,7 +7,7 @@ Open the folder containing SlimTrade, **shift + right click** inside the folder 
 ![explorer_2020-03-18_21-28-57](https://user-images.githubusercontent.com/10750321/77025671-b6ecc000-695f-11ea-9a17-81cf699abf98.png)
 
 #### Step 2
-When PowerShell opens, run the following command: `java -jar "slimtrade.jar"`
+When PowerShell opens, run the following command: `javaw -jar "slimtrade.jar"`
 
 ![image](https://user-images.githubusercontent.com/10750321/77025715-d08e0780-695f-11ea-8dfe-c83a221d17ab.png)
 
