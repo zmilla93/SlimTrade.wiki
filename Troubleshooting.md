@@ -12,7 +12,7 @@
 ***
 
 **Messages from some players aren't showing up, especially from people with Korean characters in their name.**
-* Certain parts of Korea have legal restrictions preventing companies from logging the chat of users online. Their trade messages never appear in POE's client.txt file, so they cannot be parsed by SlimTrade. The issue can only be resolved on GGG's end.
+* Certain parts of Korea have legal restrictions preventing companies from logging the chat of users online. Their trade messages never appear in POE's client.txt file, so they cannot be parsed by SlimTrade. The issue can only be resolved on GGG's end. If SlimTrade misses a message that does appear in the client.txt file, report the bug [here](https://github.com/zmilla93/SlimTrade/issues).
 
 ***
 
