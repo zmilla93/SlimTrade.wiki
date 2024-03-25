@@ -7,10 +7,10 @@
 ***
 
 **How can I run SlimTrade as an administrator?**
-1. Download `SlimTrade.bat` from [this link](https://github.com/zmilla93/SlimTradeUtils/releases/tag/v1.0.0)
-2. Place `SlimTrade.bat` in the same folder as `SlimTrade.jar`
-3. *(Optional) Create a shortcut to `SlimTrade.bat`*
-4. Double click `SlimTrade.bat` (or the shortcut)
+1. Download `SlimTrade.bat` from [this link](https://github.com/zmilla93/SlimTradeUtils/releases/tag/v1.0.0).
+2. Place `SlimTrade.bat` in the same folder as `SlimTrade.jar`.
+3. *(Optional) Create a shortcut to `SlimTrade.bat`.*
+4. Double click `SlimTrade.bat` (or the shortcut).
 
 ***
 
