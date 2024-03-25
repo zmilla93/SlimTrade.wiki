@@ -6,8 +6,11 @@
 
 ***
 
-**I'm getting a really bad graphical bug where the UI isn't being drawn correctly.**
-* This issue is being investigated, but a temporary solution can be found [here](https://github.com/zmilla93/SlimTrade/issues/5#issuecomment-646707751).
+**How can I run SlimTrade as an administrator?**
+1. Download `SlimTrade.bat` from [this link](https://github.com/zmilla93/SlimTradeUtils/releases/tag/v1.0.0)
+2. Place `SlimTrade.bat` in the same folder as `SlimTrade.jar`
+3. *(Optional) Create a shortcut to `SlimTrade.bat`*
+4. Double click `SlimTrade.bat` (or the shortcut)
 
 ***
 
