@@ -1,5 +1,5 @@
 **How do I run SlimTrade?**
-* SlimTrade is a java program, so make sure you have [java installed](https://www.java.com/).
+* SlimTrade is a java program, so make sure you have [java installed](https://www.java.com/) (Java 8 or newer).
 * Download `SlimTrade.jar` from the [latest releases](https://github.com/zmilla93/SlimTrade/releases/latest).
 * If the .jar file doesn't run when double clicked, then right click the jar file, open with, choose another app, and select Java Platform Binary. 
 * Check "Always use this app to open .jar files" to allow you to double click the file in the future.
