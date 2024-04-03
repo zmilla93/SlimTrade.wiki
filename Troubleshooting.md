@@ -1,12 +1,12 @@
 **How do I run SlimTrade?**
 * SlimTrade is a java program, so make sure you have [java installed](https://www.java.com/) (Java 8 or newer).
-* Download `SlimTrade.jar` from the [latest releases](https://github.com/zmilla93/SlimTrade/releases/latest).
+* Download `SlimTrade.jar` from the [latest releases](https://github.com/zmilla93/SlimTrade/releases/latest), then double click to run.
 * If the .jar file doesn't run when double clicked, then right click the jar file, open with, choose another app, and select Java Platform Binary. 
 * Check "Always use this app to open .jar files" to allow you to double click the file in the future.
 
 ***
 
-**How can I run SlimTrade as an administrator?**
+**How can I run SlimTrade as an administrator?** *(Not usually required, but can fix certain bugs)*
 1. Download `SlimTrade.bat` from [this link](https://github.com/zmilla93/SlimTradeUtils/releases/tag/v1.0.0).
 2. Place `SlimTrade.bat` in the same folder as `SlimTrade.jar`.
 3. *(Optional) Create a shortcut to `SlimTrade.bat`.*
@@ -15,13 +15,18 @@
 ***
 
 **Messages from some players aren't showing up, especially from people with Korean characters in their name.**
-* Certain parts of Korea have legal restrictions preventing companies from logging the chat of users online. Their trade messages never appear in POE's client.txt file, so they cannot be parsed by SlimTrade. The issue can only be resolved on GGG's end. If SlimTrade misses a message that does appear in the client.txt file, report the bug [here](https://github.com/zmilla93/SlimTrade/issues).
+* Korea has legal restrictions preventing companies from logging the chat of users online. Their trade messages never appear in POE's client.txt file, so they cannot be parsed by SlimTrade. The issue can only be resolved on GGG's end. If SlimTrade misses a message that does appear in the client.txt file, report the bug [here](https://github.com/zmilla93/SlimTrade/issues).
 
 ***
 
-**Incoming and outgoing trades are not appearing at all.**
+**Trade message appear, but the response buttons don't work.**
+* Run SlimTrade as administrator. See earlier question for instructions on how.
+
+***
+
+**Trade messages are not appearing at all.**
 * Make sure SlimTrade is set to POE's client.txt file. Check for correct hard drive and steam vs standalone.
-* Options > General > Path of Exile.
+* Options > General > Path of Exile > Client Path.
 * Steam Example `C:/Program Files (x86)/Steam/steamapps/common/Path of Exile/logs/Client.txt`
 * Standalone Example `C:/Program Files (x86)/Grinding Gear Games/Path of Exile/logs/Client.txt`
 
