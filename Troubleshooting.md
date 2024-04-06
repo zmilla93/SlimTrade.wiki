@@ -32,7 +32,7 @@
 
 ***
 
-**SlimTrade doesn't seem to save correctly, or it stops working after a while.**
+**I tried everything and things still aren't working correctly.**
 * This means the program likely crashed, and the error should be reported.
 * Run SlimTrade from the [command line](https://github.com/zmilla93/SlimTrade/wiki/Running-from-Command-Line).
 * Repeat the actions that caused the crash to see if any errors are printed out.
