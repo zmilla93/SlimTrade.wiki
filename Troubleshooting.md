@@ -40,6 +40,12 @@
 
 ***
 
+**Can I use a custom font?**
+* Yes, SlimTrade loads your system fonts when launched. Restart SlimTrade after installing a new font.
+* **When installing a font, use the "Install for all users" option or it won't show up.**
+
+***
+
 _**Didn't find your issue? Consider opening an [issue thread](https://github.com/zmilla93/SlimTrade/issues) or joining the community [Discord](https://discord.com/invite/yKdExMe).**_
 
 ***
