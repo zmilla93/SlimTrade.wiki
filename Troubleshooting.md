@@ -15,7 +15,8 @@
 ***
 
 **Messages from some players aren't showing up, especially from people with Korean characters in their name.**
-* Korea has legal restrictions preventing companies from logging the chat of users online. Their trade messages never appear in POE's client.txt file, so they cannot be parsed by SlimTrade. The issue can only be resolved on GGG's end. If SlimTrade misses a message that does appear in the client.txt file, report the bug [here](https://github.com/zmilla93/SlimTrade/issues).
+* Korea has legal restrictions preventing companies from logging the chat of users online. Their trade messages never appear in POE's client.txt file, so they cannot be parsed by SlimTrade. The issue can only be resolved on GGG's end.
+* If SlimTrade does miss a message that appears in the client.txt file, report the bug [here](https://github.com/zmilla93/SlimTrade/issues).
 
 ***
 
@@ -32,17 +33,17 @@
 
 ***
 
+**Can I use a custom font?**
+* Yes, SlimTrade loads your system fonts when launched. Restart SlimTrade after installing a new font.
+* **When installing a font, use the "Install for all users" option or it won't show up.**
+
+***
+
 **I tried everything and things still aren't working correctly.**
 * This means the program likely crashed, and the error should be reported.
 * Run SlimTrade from the [command line](https://github.com/zmilla93/SlimTrade/wiki/Running-from-Command-Line).
 * Repeat the actions that caused the crash to see if any errors are printed out.
 * If so, open a new [issue thread](https://github.com/zmilla93/SlimTrade/issues) with the crash report.
-
-***
-
-**Can I use a custom font?**
-* Yes, SlimTrade loads your system fonts when launched. Restart SlimTrade after installing a new font.
-* **When installing a font, use the "Install for all users" option or it won't show up.**
 
 ***
 
